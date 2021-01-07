@@ -2,7 +2,7 @@ Starting with LemonUI is easy! You just need to learn about a couple of things a
 
 # Remarks
 
-This Quick Start guide assumes that you already know C# and you know how Tick events work on SHVDN2, SHVDN3 and FiveM.
+This Quick Start guide assumes that you already know C# and how to use Events like Tick on SHVDN2, SHVDN3 and FiveM.
 
 # The Object Pool
 
