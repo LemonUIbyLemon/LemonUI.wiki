@@ -23,7 +23,7 @@ NativeUI.UIMenuListItem | [LemonUI.Menus.NativeListItem](#List%20Items) | You ne
 NativeUI.UIMenuDynamicListItem | [LemonUI.Menus.NativeDynamicItem](#Dynamic%20Items) | You need to specify the type of object that the menu item will store (**NativeDynamicItem\<T\>**). The name is fetched from the **T.ToString()** function.
 NativeUI.UIMenuSliderItem | [LemonUI.Menus.NativeSliderItem](#Slider%20Items) | N/A
 NativeUI.UIMenuDynamicListItem.ChangeDirection | LemonUI.Menus.Direction | N/A
-RAGENativeUI.TextFont | LemonUI.Elements.Text (**RagePluginHook Only**) | Only in RagePluginHook, where the **Font** enum is not implemented.
+RAGENativeUI.TextFont | LemonUI.Elements.Font (**RagePluginHook Only**) | Only in RagePluginHook, where the **Font** enum is not implemented.
 System.ComponentModel.CancelEventHandler | LemonUI.CancelEventHandler (**FiveM Only**) | Only in FiveM, where **System.ComponentModel.CancelEventHandler** is not implemented, see https://forum.cfx.re/t/1415267/2 for more information.
 System.ComponentModel.CancelEventArgs | LemonUI.CancelEventArgs (**FiveM Only**) | Only in FiveM, where **System.ComponentModel.CancelEventArgs** is not implemented, see https://forum.cfx.re/t/1415267/2 for more information.
 
