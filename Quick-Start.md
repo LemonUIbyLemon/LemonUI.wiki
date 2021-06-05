@@ -39,7 +39,7 @@ Just remember that Menus need to be added into an Object Pool!
 pool.Add(menu);
 ```
 
-After this, your new menu is ready to work.
+After this, your new menu is ready to work. You can show them on the screen by setting the `Visible` property to `true`.
 
 Now, let's continue with the Menu Items. There are multiple types of items that you can use in your menu:
 
