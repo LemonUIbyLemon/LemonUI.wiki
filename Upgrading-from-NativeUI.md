@@ -1,3 +1,5 @@
+> **Please note that this guide only applies to developers. If you are a user, this guide is not going to help you. Feel free to send the link of this page to the mod author so other mods can adopt LemonUI.**
+
 Upgrading from NativeUI to LemonUI is pretty straight forward. Most of the classes present on NativeUI are implemented on LemonUI with slight variations.
 
 If a feature that you use in NativeUI is missing on LemonUI, [create a new issue](https://github.com/justalemon/LemonUI/issues/new) to take a more in depth look.
