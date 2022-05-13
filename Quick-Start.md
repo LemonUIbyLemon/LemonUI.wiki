@@ -116,3 +116,15 @@ NativeSliderItem item = new NativeSliderItem("Title", "Description", 255, 160); 
 ```
 
 You can get the value with the Value property. There is also another property called Multiplier that will set the increase when moving the slider (for example, increase the numeric value by 10 instead of by 1).
+
+## Submenus
+
+`NativeMenu`'s allows you to add another menu as a submenu for quickly building menu navigation. You can add a submenu to an existing menu with the `AddSubMenu` function, like this:
+
+```cs
+NativeMenu mainMenu = new NativeMenu("Main Menu");
+NativeMenu subMenu = new NativeMenu("Sub Menu")
+NativeSubmenuItem itemThatOpensTheMenu = mainMenu.AddSubMenu(subMenu);
+```
+
+The function will return a `NativeSubmenuItem`. You can use this item to customize the item that opens up the submenu or make some permission checks before opening the menu.
