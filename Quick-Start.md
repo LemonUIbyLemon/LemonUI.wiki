@@ -123,7 +123,7 @@ You can get the value with the Value property. There is also another property ca
 
 ```cs
 NativeMenu mainMenu = new NativeMenu("Main Menu");
-NativeMenu subMenu = new NativeMenu("Sub Menu")
+NativeMenu subMenu = new NativeMenu("Sub Menu");
 NativeSubmenuItem itemThatOpensTheMenu = mainMenu.AddSubMenu(subMenu);
 ```
 
