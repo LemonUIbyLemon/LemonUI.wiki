@@ -22,7 +22,7 @@ When using the Object Pool, you need to call a function every Tick to make sure 
 pool.Process();
 ```
 
-After adding the Object Pool, you are ready to add Menus and Timer Bars!
+After adding the Object Pool, you are ready to add Menus, Timer Bars and Scaleforms!
 
 # Menus and Items
 
