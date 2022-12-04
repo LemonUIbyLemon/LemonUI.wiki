@@ -24,11 +24,19 @@ The package names are [LemonUI.SHVDN3](https://www.nuget.org/packages/LemonUI.SH
 
 After you have added your NuGet package and have your project ready, you are ready to continue!
 
-Please note that some frameworks need some extra metadata files that you need to create, so make sure to read the framework documentation if you are not sure.
+Please note that some frameworks need some extra metadata files that you need to create, so make sure to read the framework documentation if you are not sure. The known special cases are the following:
+
+### FiveM
+
+On FiveM, you need to add the following line to your `fxmanifest.lua`:
+
+```lua
+client_script "LemonUI.FiveM.net.dll"
+```
 
 # The Object Pool
 
-The Object Pool stores all of your UI Containers like Menus and Timer Bar Collections. While Object Pools are not mandatory for Menus to work, they provide extra features like Updating the position of your UI when the Resolution and Safe Zone are changed, and being able to change multiple processable elements at once.
+The Object Pool stores all of your UI Containers like Menus and Timer Bar Collections. While Object Pools are not mandatory for Menus to work, they provide extra features like updating the position of your UI when the Resolution and Safe Zone are changed, and being able to change multiple processable elements at once.
 
 You can create a new Object Pool by calling it's constructor. It does not takes any parameters.
 
