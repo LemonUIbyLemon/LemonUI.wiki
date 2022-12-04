@@ -2,7 +2,29 @@ Starting with LemonUI is easy! You just need to learn about a couple of things a
 
 # Remarks
 
-This Quick Start guide assumes that you already know C# and how to use Events like Tick on SHVDN2, SHVDN3 and FiveM.
+This Quick Start guide assumes that you already know C#, how to use Events like Tick and use your development tools (Visual Studio, Rider, `dotnet` command line, etc).
+
+# The Project
+
+To start, you need to create your csproj, or C# Project in your IDE like Visual Studio or Rider. You can even use the command line if you want to!
+
+Create your project in Visual Studio, Rider or the command line, then make sure that you have set the right framework:
+
+* FiveM: .NET Framework 4.5.2
+* RageMP: .NET Core 2.2
+* RagePluginHook: .NET Framework 4.7.2
+* SHVDN3: .NET Framework 4.8
+
+Then, add the respective NuGet Package:
+
+* Visual Studio: See [Install and manage packages in Visual Studio using the NuGet Package Manager](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio)
+* Rider: See [Consume NuGet packages﻿](https://www.jetbrains.com/help/rider/Using_NuGet.html)
+
+The package names are [LemonUI.SHVDN3](https://www.nuget.org/packages/LemonUI.SHVDN3), [LemonUI.FiveM](https://www.nuget.org/packages/LemonUI.FiveM), [LemonUI.RagePluginHook](https://www.nuget.org/packages/LemonUI.RagePluginHook) and [LemonUI.RageMP](https://www.nuget.org/packages/LemonUI.RageMP).
+
+After you have added your NuGet package and have your project ready, you are ready to continue!
+
+Please note that some frameworks need some extra metadata files that you need to create, so make sure to read the framework documentation if you are not sure.
 
 # The Object Pool
 
