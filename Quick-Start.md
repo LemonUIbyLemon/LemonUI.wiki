@@ -31,7 +31,7 @@ Please note that some frameworks need some extra metadata files that you need to
 On FiveM, you need to add the following line to your `fxmanifest.lua`:
 
 ```lua
-client_script "LemonUI.FiveM.net.dll"
+file "LemonUI.FiveM.dll"
 ```
 
 # The Object Pool
