@@ -15,6 +15,10 @@ Create your project in Visual Studio, Rider or the command line, then make sure 
 * RagePluginHook: .NET Framework 4.7.2
 * SHVDN3: .NET Framework 4.8
 
+After you have your project up and running, we can proceed to the next step.
+
+# Adding the NuGet Packages
+
 Then, add the respective NuGet Package:
 
 * Visual Studio: See [Install and manage packages in Visual Studio using the NuGet Package Manager](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio)
