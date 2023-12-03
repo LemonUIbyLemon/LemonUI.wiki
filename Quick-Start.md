@@ -69,7 +69,7 @@ NativeMenu menu = new NativeMenu("Banner Text", "Name", "Description");
 NativeMenu menu = new NativeMenu("", "Name", "Description", null);
 ```
 
-Just remember that Menus need to be added into an Object Pool!
+Just remember that all of the Menus need to be added into an Object Pool, including submenus!
 
 ```cs
 pool.Add(menu);
