@@ -60,11 +60,13 @@ After adding the Object Pool, you are ready to add Menus, Timer Bars and Scalefo
 
 # Menus and Items
 
-LemonUI allows you to create Rockstar-like menus with the NativeMenu class. You can create them by calling the constructor with the Title and Subtitle of the menu.
+LemonUI allows you to create Rockstar-like menus with the NativeMenu class. You can create them by calling the constructor with the Banner Text of the menu.
 
 ```cs
 // Recommendation: Make this a readonly field
-NativeMenu menu = new NativeMenu("Title", "Subtitle");
+NativeMenu menu = new NativeMenu("Banner Text", "Name", "Description");
+// If you don't plan to use a banner, you can set the banner text to an empty string
+NativeMenu menu = new NativeMenu("", "Name", "Description", null);
 ```
 
 Just remember that Menus need to be added into an Object Pool!
