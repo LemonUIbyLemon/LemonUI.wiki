@@ -117,6 +117,14 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 > [!WARNING]
-> The Weapon property is not supported in RageMP and AltV. You will need to use the WeaponHash property and set the hash number for the weapon (for example, 453432689 or 0x1B06D571 for the Pistol).
+> The Weapon property is not supported in RageMP and AltV. You will need to use the WeaponHash property and set the hash number for the weapon. For example, 453432689 or 0x1B06D571 for the Pistol:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    WeaponHash = 0x1B06D571,
+    Type = MessageType.Weapon
+};
+```
 
 ![image](https://github.com/user-attachments/assets/f0e093f3-39cb-4bcc-a75b-f72aa5249351)
