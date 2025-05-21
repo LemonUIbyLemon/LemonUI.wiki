@@ -101,3 +101,22 @@ BigMessage message = new BigMessage("Title", "Message", "12")
 ```
 
 ![image](https://github.com/user-attachments/assets/13d77870-e860-477d-982a-b72c307a335f)
+
+### Weapon
+
+The Weapon mode is similar to the Customizable mode, but without color support and it allows you to show the image of a weapon.
+
+Here is an example with a title, message and weapon:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    Weapon = WeaponHash.Pistol,
+    Type = MessageType.Weapon
+};
+```
+
+> [!WARNING]
+> The Weapon property is not supported in RageMP and AltV. You will need to use the WeaponHash property and set the hash number for the weapon (for example, 453432689 or 0x1B06D571 for the Pistol).
+
+![image](https://github.com/user-attachments/assets/f0e093f3-39cb-4bcc-a75b-f72aa5249351)
