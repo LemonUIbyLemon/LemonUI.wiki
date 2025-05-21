@@ -31,7 +31,7 @@ BigMessage message = new BigMessage("Title", "Message")
 
 The Rank Up mode shows a simple white text message in a black background. It is used for the Rank Up messages in GTA Online.
 
-Here is an example just a title and message:
+Here is an example with just a title and message:
 
 ```cs
 BigMessage message = new BigMessage("Title", "Message")
@@ -41,3 +41,18 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 ![image](https://github.com/user-attachments/assets/bf2d5133-9230-430d-8c2d-03bbfe8540ef)
+
+### Mission Passed Old Gen
+
+The Mission Passed Old Gen mode also shows a simple white text message in a black background, but it uses the old Xbox 360/PS3 mission passed banner.
+
+Here is an example with just a title and message:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    Type = MessageType.MissionPassedOldGen
+};
+```
+
+![image](https://github.com/user-attachments/assets/1a202547-943e-4505-a347-a7fabdbeae02)
