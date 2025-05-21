@@ -26,3 +26,18 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 ![image](https://github.com/user-attachments/assets/018b65b7-12f1-4d11-ac82-9f2abd8990e9)
+
+### Rank Up
+
+The Rank Up mode shows a simple white text message in a black background. It is used for the Rank Up messages in GTA Online.
+
+Here is an example just a title and message:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    Type = MessageType.RankUp
+};
+```
+
+![image](https://github.com/user-attachments/assets/bf2d5133-9230-430d-8c2d-03bbfe8540ef)
