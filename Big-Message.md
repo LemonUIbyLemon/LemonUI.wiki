@@ -56,3 +56,18 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 ![image](https://github.com/user-attachments/assets/1a202547-943e-4505-a347-a7fabdbeae02)
+
+### Wasted
+
+The Wasted mode is pretty much the same as the Rank Up mode, but its shown on the center of the screen. It was used for the wasted screen in the Xbox 360/PS3 versions of the game.
+
+Here is an example with just a title and message:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    Type = MessageType.Wasted
+};
+```
+
+![image](https://github.com/user-attachments/assets/f03a275b-57a3-4f1d-b0b6-80161773228c)
