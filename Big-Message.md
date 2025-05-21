@@ -128,3 +128,21 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 ![image](https://github.com/user-attachments/assets/f0e093f3-39cb-4bcc-a75b-f72aa5249351)
+
+### Centered Large
+
+> [!CAUTION]
+> It is not recommended to use this mode because the Scaleform itself is incomplete.
+
+The Centered Large mode is an incomplete version of the Customizable scaleform.
+
+Here is an example with just a title and message:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    Type = MessageType.CenteredLarge
+};
+```
+
+![image](https://github.com/user-attachments/assets/ada021d5-9992-4f0f-8b7e-780aabe2a835)
