@@ -14,6 +14,8 @@ Once you have your Big Message set up, you need to make it Visible, just like a 
 
 The default mode is called Customizable. This is just a simple Big Message with a Title and Message, alongside customizable colors. The colors are HUD Colors, you can find a list of them in the [FiveM Docmentation](https://docs.fivem.net/docs/game-references/hud-colors/).
 
+Here is an example with the text color set to HUD_COLOUR_NET_PLAYER3 and background color set to HUD_COLOUR_NET_PLAYER19:
+
 ```cs
 BigMessage message = new BigMessage("Title", "Message")
 {
