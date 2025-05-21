@@ -21,8 +21,7 @@ BigMessage message = new BigMessage("Title", "Message")
 {
     TextColor = 30,
     BackgroundColor = 46,
-    Type = MessageType.Customizable,
-    Visible = true
+    Type = MessageType.Customizable
 };
 ```
 
