@@ -86,3 +86,18 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 ![image](https://github.com/user-attachments/assets/f236a48c-9979-42b8-9475-b9f1120a0030)
+
+### Cops and Crooks
+
+The Cops and Crooks mode is the banner originally used for the beta era Cops and Crooks mode that can be seen in an archived version of [Josimar's/Steven Walsh portfolio](https://archive.fo/Hw6py).
+
+Here is an example with a title, message and rank:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message", "12")
+{
+    Type = MessageType.CopsAndCrooks
+};
+```
+
+![image](https://github.com/user-attachments/assets/13d77870-e860-477d-982a-b72c307a335f)
