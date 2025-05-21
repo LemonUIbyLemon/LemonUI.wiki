@@ -71,3 +71,18 @@ BigMessage message = new BigMessage("Title", "Message")
 ```
 
 ![image](https://github.com/user-attachments/assets/f03a275b-57a3-4f1d-b0b6-80161773228c)
+
+### Plane
+
+The Plane mode is the banner used for the Freemode Events in GTA Online.
+
+Here is an example with just a title and message:
+
+```cs
+BigMessage message = new BigMessage("Title", "Message")
+{
+    Type = MessageType.Plane
+};
+```
+
+![image](https://github.com/user-attachments/assets/f236a48c-9979-42b8-9475-b9f1120a0030)
